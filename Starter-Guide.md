@@ -26,7 +26,7 @@ The help can be translated too! For example, create a [`Help_es.php`](https://gi
 
 ## Action hooks
 
-The action hooks were originally designed for plugins. They let you modify an existing / core program functionality by calling your own function when an action is hooked. Those functions are registered in the `functions.php` (optional for modules) file which is automatically called by RosarioSIS on **every page**. Consult the [Actions.php file](https://github.com/francoisjacquet/rosariosis/blob/mobile/functions/Actions.php#L10) and find the action tag you need.
+The action hooks were originally designed for plugins. They let you modify an existing / core program functionality by calling your own function when an action is fired. Those functions are registered in the [`functions.php`](https://github.com/francoisjacquet/Example/blob/master/functions.php) file (optional for modules) which is automatically called by RosarioSIS on **every page**. Consult the [Actions.php file](https://github.com/francoisjacquet/rosariosis/blob/mobile/functions/Actions.php#L10) and find the action tag you need.
 
 ## File names
 
