@@ -35,6 +35,7 @@ Those above mentioned files, the `install.sql`, `Menu.php`, `Help_en.php`, `loca
 ## Action
 
 Now it is time for you to open your code editor, read the source code and comments, learn from it, hack it and experiment!
+Please try to respect the following [coding standards](https://github.com/francoisjacquet/rosariosis/blob/mobile/CONTRIBUTING.md#coding-standards).
 
 ## Release
 
