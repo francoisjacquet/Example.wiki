@@ -12,17 +12,17 @@ When activating it, the module is registered in the database. Technically, the [
 
 ## Browse
 
-Browsing it, you will notice new menu entries. They are all registered in the [`Menu.php`](https://github.com/francoisjacquet/Example/blob/master/Menu.php) file; even when a program is added to an existing / core module: for example, the [_Example Resource_ entry added to the Resource module](https://github.com/francoisjacquet/Example/blob/master/Menu.php).
+Browsing it, you will notice new menu entries. They are all registered in the [`Menu.php`](https://github.com/francoisjacquet/Example/blob/master/Menu.php) file; even when a program is added to an existing / core module: for example, the [_Example Resource_ entry added to the Resource module](https://github.com/francoisjacquet/Example/blob/master/Menu.php#L32).
 
 ## ![Inline help](https://www.rosariosis.org/wp-content/uploads/2015/11/icons/Help_icon.png) Help
 
-Reading the inline help, you will understand those texts are the ones present in the `Help_en.php` file.
+Reading the inline help, you will understand those texts are the ones present in the [`Help_en.php`](https://github.com/francoisjacquet/Example/blob/master/Help_en.php) file.
 
 ## Translate
 
 You can translate your module strings using Poedit. Those translations must be placed in the [`locale/`](https://github.com/francoisjacquet/Example/tree/master/locale) folder. You will find the [French](https://github.com/francoisjacquet/Example/tree/master/locale/fr_FR.utf8/LC_MESSAGES) & [Spanish](https://github.com/francoisjacquet/Example/tree/master/locale/es_ES.utf8/LC_MESSAGES) translations for the Example module along with [some instructions](https://github.com/francoisjacquet/Example/tree/master/locale) here.
 
-The help can be translated too! For example, create a `Help_es.php` file and place the Spanish here there.
+The help can be translated too! For example, create a [`Help_es.php`](https://github.com/francoisjacquet/Example/blob/master/Help_es.php) file and place the Spanish here there.
 
 ## Action hooks
 
@@ -42,6 +42,6 @@ Once your code is ready and tested, you can publish your contribution to the wor
 
 - Create a new `git` repository.
 - Name it exactly like your module folder (eg.: `My_Module`).
-- Place your files inside it, add a [`README.md`](https://github.com/francoisjacquet/Example/blob/master/README.md) file, commit and push.
+- Place your files inside it; add a [`README.md`](https://github.com/francoisjacquet/Example/blob/master/README.md), [`screenshot.png`](https://github.com/francoisjacquet/Example/blob/master/screenshot.png), and an [`icon.png`](https://github.com/francoisjacquet/Example/blob/master/icon.png). Then, commit and push.
 - Next, try to download your module.
 - Install it and activate it.
