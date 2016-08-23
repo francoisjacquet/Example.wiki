@@ -43,6 +43,6 @@ Once your code is ready and tested, you can publish your contribution to the wor
 
 - Create a new `git` repository.
 - Name it exactly like your module folder (eg.: `My_Module`).
-- Place your files inside it; add a [`README.md`](https://github.com/francoisjacquet/Example/blob/master/README.md), [`screenshot.png`](https://github.com/francoisjacquet/Example/blob/master/screenshot.png), and an [`icon.png`](https://github.com/francoisjacquet/Example/blob/master/icon.png). Then, commit and push.
+- Place your files inside it; add a [`README.md`](https://github.com/francoisjacquet/Example/blob/master/README.md), [`screenshot.png`](https://github.com/francoisjacquet/Example/blob/master/screenshot.png), an [`icon.png`](https://github.com/francoisjacquet/Example/blob/master/icon.png) and a [`LICENSE`](https://github.com/francoisjacquet/Example/blob/master/LICENSE) file. Then, commit and push.
 - Next, try to download your module.
 - Install it and activate it.
